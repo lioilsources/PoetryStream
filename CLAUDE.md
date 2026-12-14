@@ -75,6 +75,10 @@ Hive (`hive_flutter`) stores user settings as JSON in a "settings" box. Initiali
 - Poem text is split into stanzas on double newlines (`StanzaParser`)
 - Poems are YAML files in `assets/poems/` (`default.yaml` free, others are paid collections), loaded by `poem_providers.dart`
 
+## Telemetry
+
+Anonymous usage statistics via `ol1n_telemetry`: dictionary in `poetry_stream/lib/telemetry/`, documented in `docs/telemetry.md` (test keeps them equal). Silent without `TELEMETRY_KEY`/`TELEMETRY_HOST` dart-defines. A new event is a privacy-policy change.
+
 ## Language
 
 Poem content is in Czech; UI is localized (cs, en, sk) via `lib/l10n/`.
