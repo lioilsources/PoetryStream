@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:hive/hive.dart';
+import 'package:ol1n_liveops/ol1n_liveops.dart';
 import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 
 import '../l10n/l10n.dart';
@@ -34,6 +35,21 @@ class AppTelemetry {
         tester: const bool.fromEnvironment('TELEMETRY_TESTER'),
         hadDataBefore: _hadDataBefore,
         common: () => {'owns_collection': ownsCollection},
+      ),
+    );
+  }
+
+  /// The review prompt rules of ol1n_liveops. Their state stays on the
+  /// device and works without `TELEMETRY_KEY` too.
+  static Future<void> initReview() async {
+    final box = await Hive.openBox<String>('liveops');
+    await Ol1nLiveOps.init(
+      LiveOpsConfig(
+        app: 'poesie',
+        appVersion: kAppVersion,
+        appStoreId: '6767237393',
+        store: HiveTelemetryStore(box),
+        meter: Telemetry.track,
       ),
     );
   }
@@ -89,7 +105,8 @@ class AppTelemetry {
 
 /// [TelemetryStore] over a Hive box of strings (adapter from the package
 /// README).
-class HiveTelemetryStore implements TelemetryStore {
+/// Also the [LiveOpsStore] of the review prompt (same shape).
+class HiveTelemetryStore implements TelemetryStore, LiveOpsStore {
   HiveTelemetryStore(this._box);
   final Box<String> _box;
   @override

@@ -109,4 +109,7 @@ class AppLocalizationsCs extends AppLocalizations {
   @override
   String get statsToggleHint =>
       'Jak se appka používá, bez osobních údajů. Pomáhá ji zlepšovat.';
+
+  @override
+  String get rateApp => 'Ohodnotit appku';
 }

@@ -32,6 +32,7 @@ void main() async {
   // Anonymous usage statistics; silent in builds without TELEMETRY_KEY.
   AppTelemetry.ownsCollection = await ownsAnyCollection();
   await AppTelemetry.init();
+  await AppTelemetry.initReview();
 
   // Initialize purchase provider early to catch purchase stream events
   final container = ProviderContainer();

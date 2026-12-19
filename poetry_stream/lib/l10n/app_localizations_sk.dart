@@ -109,4 +109,7 @@ class AppLocalizationsSk extends AppLocalizations {
   @override
   String get statsToggleHint =>
       'Ako sa appka používa, bez osobných údajov. Pomáha ju zlepšovať.';
+
+  @override
+  String get rateApp => 'Ohodnotiť aplikáciu';
 }

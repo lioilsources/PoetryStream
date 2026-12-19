@@ -112,6 +112,11 @@ Answers: the first-session funnel and the return milestones (2nd, 3rd, 6th,
 | `start` | enum | `cold`, `resume` |
 | `session_band_first` | bool | the first session of this install in its `session_band` |
 | `days_band_first` | bool | the first session of this install in its `days_band` |
+| `day_first` | bool | the first `app_open` on this device in its local calendar day (DAU) |
+| `week_first` | bool | the first `app_open` on this device in its Monday-based week (WAU) |
+| `month_first` | bool | the first `app_open` on this device in its calendar month (MAU) |
+| `install_week` | int | optional, only with `day_first: true`; the Monday-based week of the first measured launch |
+| `day_index` | int | optional, only with `day_first: true`; days since the first measured launch, capped at 400 |
 | `campaign` | campaign | optional; QR campaign of a new install, `^[a-z0-9-]{1,24}$` |
 
 ### `screen_view`
@@ -256,3 +261,34 @@ The restore ended. Answers: does restoring work.
 | `result` | enum | `ok`, `cancel`, `error`, `background` |
 | `secs` | int | foreground seconds |
 | `collections` | int | collections newly unlocked by this restore |
+
+### `core_action`
+
+The app's main action succeeded. Sent by `ol1n_liveops` (`Ol1nLiveOps.coreAction`); it also feeds the review prompt rules. Answers: how often the main action succeeds.
+
+| Property | Type | Values |
+|---|---|---|
+| `action` | enum | `poem_read` |
+
+### `paywall_view`
+
+The store sheet (cart icon) was opened. Sent by `ol1n_liveops`. No properties.
+
+| Property | Type | Values |
+|---|---|---|
+
+### `review_requested`
+
+`ol1n_liveops` asked the system for the native review dialog after a happy moment (its shared rules: enough active days and main actions, no recent error, at most 3 a year). The store decides whether the dialog really shows. Answers: how many prompts each moment produces.
+
+| Property | Type | Values |
+|---|---|---|
+| `moment` | enum | `poem_read` |
+
+### `store_review_link`
+
+"Rate the app" was tapped in the store sheet; it opens the store page, never the dialog. Sent by `ol1n_liveops`. No properties.
+
+| Property | Type | Values |
+|---|---|---|
+
