@@ -3,6 +3,7 @@ import '../engine/verse_engine.dart';
 import '../models/display_mode.dart';
 import '../models/verse_state.dart';
 import '../telemetry/app_telemetry.dart';
+import '../telemetry/review_moments.dart';
 import 'poem_providers.dart';
 
 class VerseNotifier extends StateNotifier<VerseState?> {
@@ -50,6 +51,7 @@ final verseProvider =
     final poems = ref.read(poemListProvider);
     if (i >= 0 && i < poems.length) {
       AppTelemetry.poemFinished(DisplayMode.reading, poems[i].collectionId);
+      reviewSuccess('poem_read');
     }
   });
 });

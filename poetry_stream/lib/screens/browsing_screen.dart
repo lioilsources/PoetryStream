@@ -14,6 +14,7 @@ import '../widgets/poem_list_button.dart';
 import '../widgets/store_button.dart';
 import '../l10n/l10n.dart';
 import '../telemetry/app_telemetry.dart';
+import '../telemetry/review_moments.dart';
 
 class BrowsingScreen extends ConsumerStatefulWidget {
   const BrowsingScreen({super.key});
@@ -86,6 +87,7 @@ class _BrowsingScreenState extends ConsumerState<BrowsingScreen> {
         from < poems.length &&
         now.difference(_poemSince) >= _minPoemStay) {
       AppTelemetry.poemFinished(DisplayMode.browsing, poems[from].collectionId);
+      reviewSuccess('poem_read');
     }
     _poemSince = now;
   }

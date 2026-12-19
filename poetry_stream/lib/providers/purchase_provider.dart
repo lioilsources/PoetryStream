@@ -9,6 +9,7 @@ import '../models/purchase_state.dart';
 import 'poem_providers.dart';
 import '../l10n/l10n.dart';
 import '../telemetry/app_telemetry.dart';
+import '../telemetry/review_moments.dart';
 
 /// Whether this device has unlocked any paid collection (read once at start
 /// for the telemetry common property).
@@ -121,6 +122,7 @@ class PurchaseNotifier extends StateNotifier<PurchaseState> {
   void _showError(String message) {
     state = state.copyWith(errorMessage: () => message);
     Telemetry.errorShown('purchase');
+    reviewNegative('purchase');
     if (_restoreFlow != null) _restoreFailed = true;
   }
 

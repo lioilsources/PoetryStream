@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:ol1n_liveops/ol1n_liveops.dart';
 import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 import '../core/constants/visual.dart';
 import '../data/repositories/collection_repository.dart';
@@ -11,13 +12,15 @@ import '../telemetry/app_telemetry.dart';
 class StoreButton extends StatelessWidget {
   const StoreButton({super.key});
 
-  void _openSheet(BuildContext context) {
+  Future<void> _openSheet(BuildContext context) async {
     Telemetry.feature('store');
-    final purchase = ProviderScope.containerOf(context).read(purchaseProvider);
+    final container = ProviderScope.containerOf(context, listen: false);
+    final purchase = container.read(purchaseProvider);
     if (!purchase.isLoading && !purchase.isAvailable) {
       Telemetry.errorShown('store_unavailable');
     }
-    AppTelemetry.sheet(
+    Ol1nLiveOps.paywallView();
+    await AppTelemetry.sheet(
       'store',
       () => showModalBottomSheet<void>(
         context: context,
@@ -26,6 +29,11 @@ class StoreButton extends StatelessWidget {
         builder: (_) => const _StoreSheet(),
       ),
     );
+    // Closed without a new collection: no review prompt right after.
+    final after = container.read(purchaseProvider).unlockedCollectionIds;
+    if (after.length <= purchase.unlockedCollectionIds.length) {
+      Ol1nLiveOps.paywallClosed();
+    }
   }
 
   @override
@@ -205,6 +213,26 @@ class _StoreSheet extends ConsumerWidget {
                         ),
                 ),
               ),
+            ),
+          ),
+
+          // Opens the store page, never the native review dialog.
+          Padding(
+            padding: const EdgeInsets.fromLTRB(12, 0, 12, 12),
+            child: ListTile(
+              key: const Key('rate-app'),
+              leading: Icon(
+                Icons.star_outline,
+                color: Colors.white.withValues(alpha: 0.4),
+              ),
+              title: Text(
+                context.l10n.rateApp,
+                style: GoogleFonts.spectral(
+                  fontSize: 15,
+                  color: Colors.white.withValues(alpha: 0.6),
+                ),
+              ),
+              onTap: Ol1nLiveOps.review.openStorePage,
             ),
           ),
 

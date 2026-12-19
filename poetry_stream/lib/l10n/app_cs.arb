@@ -123,5 +123,9 @@
   "statsToggleHint": "Jak se appka používá, bez osobních údajů. Pomáhá ji zlepšovat.",
   "@statsToggleHint": {
     "description": "Subtitle of the anonymous statistics switch"
+  },
+  "rateApp": "Ohodnotit appku",
+  "@rateApp": {
+    "description": "Row in the store sheet that opens the app page in the App Store or Google Play to rate it"
   }
 }

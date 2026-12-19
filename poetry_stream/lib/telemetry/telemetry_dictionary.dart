@@ -76,5 +76,10 @@ final poesieDictionary = TelemetryDictionary(
       'restore',
       end: {'collections': const IntProp(100)},
     ),
+    // Sent by ol1n_liveops through `Telemetry.track`.
+    ...TelemetryDictionary.liveOps(
+      coreActions: {'poem_read'},
+      moments: {'poem_read'},
+    ),
   },
 );

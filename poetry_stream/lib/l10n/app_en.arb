@@ -25,5 +25,6 @@
   "poemCount": "{count, plural, =1{1 poem} other{{count} poems}}",
   "stanzaCount": "{count, plural, =1{1 stanza} other{{count} stanzas}}",
   "statsToggle": "Anonymous statistics",
-  "statsToggleHint": "How the app is used, with no personal data. Helps improve it."
+  "statsToggleHint": "How the app is used, with no personal data. Helps improve it.",
+  "rateApp": "Rate the app"
 }
