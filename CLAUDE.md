@@ -1,84 +1,33 @@
-# CLAUDE.md
+# PoetryStream
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+## Účel
+Flutter appka, která předvádí českou poezii jako meditativní proud animovaných veršů. Platformy: iOS, Android, macOS, Windows, Linux. Projekt Flutteru je v `poetry_stream/`. Báseň je obsah (česky), UI je cs, en, sk.
 
-## Project Overview
-
-PoetryStream is a Flutter app that presents Czech poetry as a meditative experience with animated verse streaming. Platform folders: iOS, Android, macOS, Windows, Linux, web. The Flutter project lives in `poetry_stream/`.
-
-## Common Commands
-
-All commands should be run from the `poetry_stream/` directory:
-
-```bash
-# Install dependencies
-flutter pub get
-
-# Run the app
-flutter run
-
-# Run on a specific device
-flutter run -d <device_id>
-
-# Static analysis (linting)
-flutter analyze
-
-# Run tests
-flutter test
-
-# Run a single test file
-flutter test test/widget_test.dart
-
-# Build for iOS
-flutter build ios
-
-# Build for Android
-flutter build apk
+## Build a test
+Vše ze složky `poetry_stream/`:
 ```
+flutter pub get
+flutter analyze --no-fatal-infos   # gate (CI)
+flutter test                       # gate (CI)
+flutter run -d <device>
+flutter build apk | flutter build ios
+```
+CI: `.github/workflows/ci.yml`. Release: `release-{android,ios,macos,linux,windows}.yml`.
 
-## Architecture
+## Mapa
+- `poetry_stream/lib/engine/` `VerseEngine` (časovač veršů), `BrowsingController` (nekonečný scroll).
+- `lib/providers/` Riverpod: `verse_provider`, `settings_provider` (Hive), `poem_providers`, `purchase_provider`.
+- `lib/screens/` `StreamScreen` (stream a čtení), `browsing_screen`. `lib/widgets/`, `lib/models/`.
+- `lib/core/constants/` `timing.dart`, `visual.dart` (fonty, palety, velikosti).
+- `lib/data/purchase/`, `lib/data/repositories/` nákupy a sbírky.
+- `assets/poems/*.yaml` básně: `default.yaml` zdarma, ostatní placené sbírky (YAML se registruje sám).
+- `lib/telemetry/` anonymní statistiky, `lib/l10n/` ARB (cs, en, sk).
+- `docs/` GitHub Pages (index, privacy-policy, support) a `docs/telemetry.md`.
 
-### State Management: Riverpod
+## Invarianty
+- Telemetrie přes `ol1n_telemetry`: slovník v `lib/telemetry/` musí odpovídat `docs/telemetry.md` (hlídá test). Bez dart-define `TELEMETRY_KEY`/`TELEMETRY_HOST` je ticho. Nová událost = změna privacy policy.
+- Text básně se dělí na sloky po prázdném řádku (`StanzaParser`); režimy `stream` a `reading` sdílejí `StreamScreen`.
+- UI texty přes ARB, žádné natvrdo.
 
-Three core providers drive the app:
-
-- **`verseProvider`** (`providers/verse_provider.dart`) — StateNotifier wrapping `VerseEngine`. Controls verse playback (play/pause/toggle), tracks current verse display state.
-- **`settingsProvider`** (`providers/settings_provider.dart`) — StateNotifier<UserSettings> backed by Hive local storage. Tracks display mode, timing, background theme. Auto-persists on change.
-- **`poemListProvider`** (`providers/poem_providers.dart`) — StateNotifier<List<Poem>>. Maintains the full poem corpus.
-
-### Three Display Modes (DisplayMode enum)
-
-1. **stream** — Random shuffle of all stanzas across all poems, auto-playing with fade animations
-2. **reading** — Sequential reading through poems stanza by stanza
-3. **browsing** — Continuous scroll through poems with infinite wrap-around
-
-`stream` and `reading` share `StreamScreen`; `browsing` uses `BrowsingScreen`. Mode routing happens in `app.dart` via `_ModeRouter` which watches `settingsProvider.displayMode`.
-
-### Engine Layer (`lib/engine/`)
-
-- **`VerseEngine`** — Timer-based verse cycling. Animation cycle: fadeIn → display → fadeOut → next verse (durations in `core/constants/timing.dart`). Randomly assigns style per stanza (font, color palette, size) from `VisualConstants`, ensuring no consecutive repeats.
-- **`BrowsingController`** (`browsing_controller.dart`) — Infinite scroll via a 3× repeated corpus; jumps back to the middle copy near either edge.
-
-### Visual System (`lib/core/constants/visual.dart`)
-
-12 Google Fonts, 10 color palettes (text + glow), 6 font sizes, 30% italic chance. Background: dark charcoal base with animated radial gradients and grain overlay texture (40s loop via `AnimatedBackground` CustomPainter).
-
-### Persistence
-
-Hive (`hive_flutter`) stores user settings as JSON in a "settings" box. Initialized in `main.dart` before app launch.
-
-### Key Patterns
-
-- `ConsumerWidget`/`ConsumerStatefulWidget` for Riverpod provider access
-- `WidgetsBinding.instance.addPostFrameCallback` for post-render initialization in screens
-- Models use `toJson`/`fromJson` for Hive serialization
-- Poem text is split into stanzas on double newlines (`StanzaParser`)
-- Poems are YAML files in `assets/poems/` (`default.yaml` free, others are paid collections), loaded by `poem_providers.dart`
-
-## Telemetry
-
-Anonymous usage statistics via `ol1n_telemetry`: dictionary in `poetry_stream/lib/telemetry/`, documented in `docs/telemetry.md` (test keeps them equal). Silent without `TELEMETRY_KEY`/`TELEMETRY_HOST` dart-defines. A new event is a privacy-policy change.
-
-## Language
-
-Poem content is in Czech; UI is localized (cs, en, sk) via `lib/l10n/`.
+## Kam dál
+`docs/architecture.md` (stav, režimy, engine, vizuální systém, vzory), `docs/telemetry.md`, `README.md`, `Prompts/` (plány IAP, UX, ad-hoc distribuce), `CHANGELOG.md`.
