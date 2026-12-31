@@ -37,7 +37,7 @@ Czech, so nobody buys a collection expecting translations.
 | Free or paid | — | Free (with in-app products) |
 | Category | — | **Books & Reference** |
 | Tags | — | pick from Play's list whatever is closest to: Poetry, Literature, Books, Relaxation/Meditation (Play offers a fixed list; max 5) |
-| Contact email | — | `oldrich.vorechovsky.jr@gmail.com` |
+| Contact email | — | `business@olin.now` |
 | Website | — | `https://lioilsources.github.io/PoetryStream/` |
 | Privacy Policy | — | `https://lioilsources.github.io/PoetryStream/privacy-policy.html` |
 
@@ -234,7 +234,7 @@ collections are not needed for review.
 
 ### Content rating (IARC questionnaire)
 
-Email: `oldrich.vorechovsky.jr@gmail.com`. Category: **"Reference, News, or
+Email: `business@olin.now`. Category: **"Reference, News, or
 Educational"** if offered, otherwise **"Entertainment"** (a poetry reader —
 static text, no game, no social features). Answer from the actual poems; they
 are mature literary verse. Found in `assets/poems/*.yaml`:
