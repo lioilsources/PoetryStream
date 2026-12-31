@@ -23,5 +23,8 @@
   "buyWithPrice": "קנייה ב-{price}",
   "poemFallbackTitle": "שיר {number}",
   "poemCount": "{count, plural, one{שיר אחד} two{שני שירים} other{{count} שירים} many{{count} שירים}}",
-  "stanzaCount": "{count, plural, one{בית אחד} two{שני בתים} other{{count} בתים} many{{count} בתים}}"
+  "stanzaCount": "{count, plural, one{בית אחד} two{שני בתים} other{{count} בתים} many{{count} בתים}}",
+  "statsToggle": "סטטיסטיקות אנונימיות",
+  "statsToggleHint": "איך משתמשים באפליקציה, ללא נתונים אישיים. עוזר לשפר אותה.",
+  "rateApp": "דירוג האפליקציה"
 }

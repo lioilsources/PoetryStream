@@ -23,5 +23,8 @@
   "buyWithPrice": "شراء {price}",
   "poemFallbackTitle": "قصيدة {number}",
   "poemCount": "{count, plural, zero{لا قصائد} one{قصيدة واحدة} two{قصيدتان} few{{count} قصائد} many{{count} قصيدة} other{{count} قصيدة}}",
-  "stanzaCount": "{count, plural, zero{لا مقاطع} one{مقطع واحد} two{مقطعان} few{{count} مقاطع} many{{count} مقطعًا} other{{count} مقطع}}"
+  "stanzaCount": "{count, plural, zero{لا مقاطع} one{مقطع واحد} two{مقطعان} few{{count} مقاطع} many{{count} مقطعًا} other{{count} مقطع}}",
+  "statsToggle": "إحصاءات مجهولة",
+  "statsToggleHint": "كيفية استخدام التطبيق دون أي بيانات شخصية. تساعد في تحسينه.",
+  "rateApp": "قيّم التطبيق"
 }

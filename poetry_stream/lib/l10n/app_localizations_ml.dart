@@ -98,4 +98,14 @@ class AppLocalizationsMl extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsToggle => 'അജ്ഞാത സ്ഥിതിവിവരക്കണക്കുകൾ';
+
+  @override
+  String get statsToggleHint =>
+      'വ്യക്തിഗത വിവരങ്ങളില്ലാതെ ആപ്പ് എങ്ങനെ ഉപയോഗിക്കപ്പെടുന്നു. ഇത് മെച്ചപ്പെടുത്താൻ സഹായിക്കുന്നു.';
+
+  @override
+  String get rateApp => 'ആപ്പിനെ റേറ്റ് ചെയ്യുക';
 }

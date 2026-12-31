@@ -23,5 +23,8 @@
   "buyWithPrice": "{price}க்கு வாங்கு",
   "poemFallbackTitle": "கவிதை {number}",
   "poemCount": "{count, plural, other{{count} கவிதைகள்}}",
-  "stanzaCount": "{count, plural, other{{count} பத்திகள்}}"
+  "stanzaCount": "{count, plural, other{{count} பத்திகள்}}",
+  "statsToggle": "பெயர் குறிப்பிடாத புள்ளிவிவரங்கள்",
+  "statsToggleHint": "தனிப்பட்ட தரவு இல்லாமல் ஆப் எப்படிப் பயன்படுத்தப்படுகிறது. அதை மேம்படுத்த உதவுகிறது.",
+  "rateApp": "ஆப்பை மதிப்பிடுங்கள்"
 }

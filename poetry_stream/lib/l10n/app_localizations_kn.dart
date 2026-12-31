@@ -97,4 +97,14 @@ class AppLocalizationsKn extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsToggle => 'ಅನಾಮಧೇಯ ಅಂಕಿಅಂಶಗಳು';
+
+  @override
+  String get statsToggleHint =>
+      'ವೈಯಕ್ತಿಕ ಡೇಟಾ ಇಲ್ಲದೆ ಆ್ಯಪ್ ಹೇಗೆ ಬಳಕೆಯಾಗುತ್ತದೆ. ಅದನ್ನು ಉತ್ತಮಗೊಳಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.';
+
+  @override
+  String get rateApp => 'ಆ್ಯಪ್‌ಗೆ ರೇಟ್ ಮಾಡಿ';
 }

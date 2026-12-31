@@ -97,4 +97,14 @@ class AppLocalizationsGu extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsToggle => 'અનામી આંકડા';
+
+  @override
+  String get statsToggleHint =>
+      'એપનો ઉપયોગ કેવી રીતે થાય છે, અંગત માહિતી વિના. તેને સુધારવામાં મદદ કરે છે.';
+
+  @override
+  String get rateApp => 'એપને રેટ કરો';
 }

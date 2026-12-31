@@ -23,5 +23,8 @@
   "buyWithPrice": "KUPI {price}",
   "poemFallbackTitle": "Pesem {number}",
   "poemCount": "{count, plural, one{{count} pesem} two{{count} pesmi} few{{count} pesmi} other{{count} pesmi}}",
-  "stanzaCount": "{count, plural, one{{count} kitica} two{{count} kitici} few{{count} kitice} other{{count} kitic}}"
+  "stanzaCount": "{count, plural, one{{count} kitica} two{{count} kitici} few{{count} kitice} other{{count} kitic}}",
+  "statsToggle": "Anonimna statistika",
+  "statsToggleHint": "Kako se aplikacija uporablja, brez osebnih podatkov. Pomaga jo izboljšati.",
+  "rateApp": "Oceni aplikacijo"
 }

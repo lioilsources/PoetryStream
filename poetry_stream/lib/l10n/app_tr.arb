@@ -23,5 +23,8 @@
   "buyWithPrice": "{price} SATIN AL",
   "poemFallbackTitle": "Şiir {number}",
   "poemCount": "{count, plural, one{{count} şiir} other{{count} şiir}}",
-  "stanzaCount": "{count, plural, one{{count} kıta} other{{count} kıta}}"
+  "stanzaCount": "{count, plural, one{{count} kıta} other{{count} kıta}}",
+  "statsToggle": "Anonim istatistikler",
+  "statsToggleHint": "Uygulamanın nasıl kullanıldığı, kişisel veri olmadan. Geliştirmeye yardımcı olur.",
+  "rateApp": "Uygulamayı değerlendir"
 }

@@ -23,5 +23,8 @@
   "buyWithPrice": "{price} ਵਿੱਚ ਖਰੀਦੋ",
   "poemFallbackTitle": "ਕਵਿਤਾ {number}",
   "poemCount": "{count, plural, other{{count} ਕਵਿਤਾਵਾਂ}}",
-  "stanzaCount": "{count, plural, other{{count} ਬੰਦ}}"
+  "stanzaCount": "{count, plural, other{{count} ਬੰਦ}}",
+  "statsToggle": "ਗੁਮਨਾਮ ਅੰਕੜੇ",
+  "statsToggleHint": "ਨਿੱਜੀ ਡੇਟਾ ਤੋਂ ਬਿਨਾਂ ਐਪ ਕਿਵੇਂ ਵਰਤੀ ਜਾਂਦੀ ਹੈ। ਇਸਨੂੰ ਬਿਹਤਰ ਬਣਾਉਣ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ।",
+  "rateApp": "ਐਪ ਨੂੰ ਰੇਟ ਕਰੋ"
 }

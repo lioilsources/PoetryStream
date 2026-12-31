@@ -98,4 +98,14 @@ class AppLocalizationsVi extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsToggle => 'Thống kê ẩn danh';
+
+  @override
+  String get statsToggleHint =>
+      'Cách ứng dụng được sử dụng, không có dữ liệu cá nhân. Giúp cải thiện ứng dụng.';
+
+  @override
+  String get rateApp => 'Đánh giá ứng dụng';
 }

@@ -100,4 +100,14 @@ class AppLocalizationsFi extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsToggle => 'Anonyymit tilastot';
+
+  @override
+  String get statsToggleHint =>
+      'Miten sovellusta käytetään, ilman henkilötietoja. Auttaa parantamaan sitä.';
+
+  @override
+  String get rateApp => 'Arvioi sovellus';
 }

@@ -97,4 +97,13 @@ class AppLocalizationsJa extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsToggle => '匿名の統計';
+
+  @override
+  String get statsToggleHint => '個人データなしで、アプリの使われ方を集計します。改善に役立てます。';
+
+  @override
+  String get rateApp => 'アプリを評価する';
 }

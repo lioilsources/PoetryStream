@@ -23,5 +23,8 @@
   "buyWithPrice": "COMPRAR {price}",
   "poemFallbackTitle": "Poema {number}",
   "poemCount": "{count, plural, one{{count} poema} other{{count} poemas}}",
-  "stanzaCount": "{count, plural, one{{count} estrofe} other{{count} estrofes}}"
+  "stanzaCount": "{count, plural, one{{count} estrofe} other{{count} estrofes}}",
+  "statsToggle": "Estatísticas anônimas",
+  "statsToggleHint": "Como o app é usado, sem dados pessoais. Ajuda a melhorá-lo.",
+  "rateApp": "Avaliar o app"
 }

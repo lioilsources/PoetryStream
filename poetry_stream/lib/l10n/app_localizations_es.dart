@@ -100,4 +100,14 @@ class AppLocalizationsEs extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsToggle => 'Estadísticas anónimas';
+
+  @override
+  String get statsToggleHint =>
+      'Cómo se usa la app, sin datos personales. Ayuda a mejorarla.';
+
+  @override
+  String get rateApp => 'Valorar la app';
 }

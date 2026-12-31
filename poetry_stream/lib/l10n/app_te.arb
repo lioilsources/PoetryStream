@@ -23,5 +23,8 @@
   "buyWithPrice": "{price}కి కొనండి",
   "poemFallbackTitle": "కవిత {number}",
   "poemCount": "{count, plural, other{{count} కవితలు}}",
-  "stanzaCount": "{count, plural, other{{count} చరణాలు}}"
+  "stanzaCount": "{count, plural, other{{count} చరణాలు}}",
+  "statsToggle": "అనామక గణాంకాలు",
+  "statsToggleHint": "వ్యక్తిగత డేటా లేకుండా యాప్‌ను ఎలా ఉపయోగిస్తున్నారు. దీన్ని మెరుగుపరచడానికి సహాయపడుతుంది.",
+  "rateApp": "యాప్‌కు రేటింగ్ ఇవ్వండి"
 }

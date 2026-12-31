@@ -100,4 +100,14 @@ class AppLocalizationsDa extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsToggle => 'Anonym statistik';
+
+  @override
+  String get statsToggleHint =>
+      'Hvordan appen bruges, uden personlige data. Hjælper med at forbedre den.';
+
+  @override
+  String get rateApp => 'Bedøm appen';
 }

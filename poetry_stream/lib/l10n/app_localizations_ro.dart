@@ -102,4 +102,14 @@ class AppLocalizationsRo extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsToggle => 'Statistici anonime';
+
+  @override
+  String get statsToggleHint =>
+      'Cum este folosită aplicația, fără date personale. Ajută la îmbunătățirea ei.';
+
+  @override
+  String get rateApp => 'Evaluează aplicația';
 }

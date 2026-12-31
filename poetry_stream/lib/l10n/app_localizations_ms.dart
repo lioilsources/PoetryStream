@@ -97,4 +97,14 @@ class AppLocalizationsMs extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsToggle => 'Statistik tanpa nama';
+
+  @override
+  String get statsToggleHint =>
+      'Bagaimana apl digunakan, tanpa data peribadi. Membantu menambah baik apl.';
+
+  @override
+  String get rateApp => 'Nilaikan apl';
 }

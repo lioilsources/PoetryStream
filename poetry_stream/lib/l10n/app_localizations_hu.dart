@@ -100,4 +100,14 @@ class AppLocalizationsHu extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsToggle => 'Névtelen statisztika';
+
+  @override
+  String get statsToggleHint =>
+      'Hogyan használják az alkalmazást, személyes adatok nélkül. Segít a fejlesztésében.';
+
+  @override
+  String get rateApp => 'Az alkalmazás értékelése';
 }

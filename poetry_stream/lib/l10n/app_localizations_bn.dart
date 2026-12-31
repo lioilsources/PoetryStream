@@ -99,4 +99,14 @@ class AppLocalizationsBn extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsToggle => 'বেনামি পরিসংখ্যান';
+
+  @override
+  String get statsToggleHint =>
+      'ব্যক্তিগত তথ্য ছাড়াই অ্যাপটি কীভাবে ব্যবহৃত হয়। এটি উন্নত করতে সাহায্য করে।';
+
+  @override
+  String get rateApp => 'অ্যাপটিকে রেট দিন';
 }

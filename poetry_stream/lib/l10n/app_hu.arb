@@ -23,5 +23,8 @@
   "buyWithPrice": "VÁSÁRLÁS {price}",
   "poemFallbackTitle": "{number}. vers",
   "poemCount": "{count, plural, one{{count} vers} other{{count} vers}}",
-  "stanzaCount": "{count, plural, one{{count} versszak} other{{count} versszak}}"
+  "stanzaCount": "{count, plural, one{{count} versszak} other{{count} versszak}}",
+  "statsToggle": "Névtelen statisztika",
+  "statsToggleHint": "Hogyan használják az alkalmazást, személyes adatok nélkül. Segít a fejlesztésében.",
+  "rateApp": "Az alkalmazás értékelése"
 }

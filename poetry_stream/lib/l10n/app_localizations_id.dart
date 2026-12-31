@@ -97,4 +97,14 @@ class AppLocalizationsId extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsToggle => 'Statistik anonim';
+
+  @override
+  String get statsToggleHint =>
+      'Cara aplikasi digunakan, tanpa data pribadi. Membantu menyempurnakannya.';
+
+  @override
+  String get rateApp => 'Beri nilai aplikasi';
 }

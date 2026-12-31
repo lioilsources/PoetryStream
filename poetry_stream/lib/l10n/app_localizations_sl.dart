@@ -103,4 +103,14 @@ class AppLocalizationsSl extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsToggle => 'Anonimna statistika';
+
+  @override
+  String get statsToggleHint =>
+      'Kako se aplikacija uporablja, brez osebnih podatkov. Pomaga jo izboljšati.';
+
+  @override
+  String get rateApp => 'Oceni aplikacijo';
 }

@@ -23,5 +23,8 @@
   "buyWithPrice": "{price} ಗೆ ಖರೀದಿಸಿ",
   "poemFallbackTitle": "ಕವನ {number}",
   "poemCount": "{count, plural, other{{count} ಕವನಗಳು}}",
-  "stanzaCount": "{count, plural, other{{count} ನುಡಿಗಳು}}"
+  "stanzaCount": "{count, plural, other{{count} ನುಡಿಗಳು}}",
+  "statsToggle": "ಅನಾಮಧೇಯ ಅಂಕಿಅಂಶಗಳು",
+  "statsToggleHint": "ವೈಯಕ್ತಿಕ ಡೇಟಾ ಇಲ್ಲದೆ ಆ್ಯಪ್ ಹೇಗೆ ಬಳಕೆಯಾಗುತ್ತದೆ. ಅದನ್ನು ಉತ್ತಮಗೊಳಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
+  "rateApp": "ಆ್ಯಪ್‌ಗೆ ರೇಟ್ ಮಾಡಿ"
 }

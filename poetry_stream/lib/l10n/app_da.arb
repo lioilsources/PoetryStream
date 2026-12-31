@@ -23,5 +23,8 @@
   "buyWithPrice": "KØB {price}",
   "poemFallbackTitle": "Digt {number}",
   "poemCount": "{count, plural, one{{count} digt} other{{count} digte}}",
-  "stanzaCount": "{count, plural, one{{count} strofe} other{{count} strofer}}"
+  "stanzaCount": "{count, plural, one{{count} strofe} other{{count} strofer}}",
+  "statsToggle": "Anonym statistik",
+  "statsToggleHint": "Hvordan appen bruges, uden personlige data. Hjælper med at forbedre den.",
+  "rateApp": "Bedøm appen"
 }

@@ -97,6 +97,15 @@ class AppLocalizationsZh extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsToggle => '匿名统计';
+
+  @override
+  String get statsToggleHint => '了解应用的使用情况，不含个人数据。有助于改进应用。';
+
+  @override
+  String get rateApp => '为应用评分';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hans`).
@@ -192,6 +201,15 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsToggle => '匿名统计';
+
+  @override
+  String get statsToggleHint => '了解应用的使用情况，不含个人数据。有助于改进应用。';
+
+  @override
+  String get rateApp => '为应用评分';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hant`).
@@ -287,4 +305,13 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsToggle => '匿名統計';
+
+  @override
+  String get statsToggleHint => '了解應用程式的使用情況，不含個人資料。有助於改進應用程式。';
+
+  @override
+  String get rateApp => '為應用程式評分';
 }

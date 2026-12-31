@@ -100,6 +100,16 @@ class AppLocalizationsPt extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsToggle => 'Estatísticas anônimas';
+
+  @override
+  String get statsToggleHint =>
+      'Como o app é usado, sem dados pessoais. Ajuda a melhorá-lo.';
+
+  @override
+  String get rateApp => 'Avaliar o app';
 }
 
 /// The translations for Portuguese, as used in Brazil (`pt_BR`).
@@ -198,6 +208,16 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsToggle => 'Estatísticas anônimas';
+
+  @override
+  String get statsToggleHint =>
+      'Como o app é usado, sem dados pessoais. Ajuda a melhorá-lo.';
+
+  @override
+  String get rateApp => 'Avaliar o app';
 }
 
 /// The translations for Portuguese, as used in Portugal (`pt_PT`).
@@ -296,4 +316,14 @@ class AppLocalizationsPtPt extends AppLocalizationsPt {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsToggle => 'Estatísticas anónimas';
+
+  @override
+  String get statsToggleHint =>
+      'Como a app é utilizada, sem dados pessoais. Ajuda a melhorá-la.';
+
+  @override
+  String get rateApp => 'Avaliar a app';
 }

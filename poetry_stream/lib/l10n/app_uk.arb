@@ -23,5 +23,8 @@
   "buyWithPrice": "КУПИТИ {price}",
   "poemFallbackTitle": "Вірш {number}",
   "poemCount": "{count, plural, one{{count} вірш} few{{count} вірші} many{{count} віршів} other{{count} вірша}}",
-  "stanzaCount": "{count, plural, one{{count} строфа} few{{count} строфи} many{{count} строф} other{{count} строфи}}"
+  "stanzaCount": "{count, plural, one{{count} строфа} few{{count} строфи} many{{count} строф} other{{count} строфи}}",
+  "statsToggle": "Анонімна статистика",
+  "statsToggleHint": "Як використовується застосунок, без особистих даних. Допомагає його покращувати.",
+  "rateApp": "Оцінити застосунок"
 }

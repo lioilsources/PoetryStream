@@ -97,4 +97,14 @@ class AppLocalizationsOr extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsToggle => 'ଅଜ୍ଞାତ ପରିସଂଖ୍ୟାନ';
+
+  @override
+  String get statsToggleHint =>
+      'ବ୍ୟକ୍ତିଗତ ତଥ୍ୟ ବିନା ଆପ୍ କିପରି ବ୍ୟବହୃତ ହୁଏ। ଏହାକୁ ଉନ୍ନତ କରିବାରେ ସାହାଯ୍ୟ କରେ।';
+
+  @override
+  String get rateApp => 'ଆପ୍‌କୁ ରେଟ୍ କରନ୍ତୁ';
 }

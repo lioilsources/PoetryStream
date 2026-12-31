@@ -23,5 +23,8 @@
   "buyWithPrice": "CUMPĂRĂ {price}",
   "poemFallbackTitle": "Poezia {number}",
   "poemCount": "{count, plural, one{{count} poezie} few{{count} poezii} other{{count} de poezii}}",
-  "stanzaCount": "{count, plural, one{{count} strofă} few{{count} strofe} other{{count} de strofe}}"
+  "stanzaCount": "{count, plural, one{{count} strofă} few{{count} strofe} other{{count} de strofe}}",
+  "statsToggle": "Statistici anonime",
+  "statsToggleHint": "Cum este folosită aplicația, fără date personale. Ajută la îmbunătățirea ei.",
+  "rateApp": "Evaluează aplicația"
 }

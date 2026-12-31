@@ -23,5 +23,8 @@
   "buyWithPrice": "{price} میں خریدیں",
   "poemFallbackTitle": "نظم {number}",
   "poemCount": "{count, plural, one{{count} نظم} other{{count} نظمیں}}",
-  "stanzaCount": "{count, plural, one{{count} بند} other{{count} بند}}"
+  "stanzaCount": "{count, plural, one{{count} بند} other{{count} بند}}",
+  "statsToggle": "گمنام اعداد و شمار",
+  "statsToggleHint": "ذاتی ڈیٹا کے بغیر ایپ کیسے استعمال ہوتی ہے۔ اسے بہتر بنانے میں مدد دیتا ہے۔",
+  "rateApp": "ایپ کو ریٹ کریں"
 }

@@ -104,4 +104,14 @@ class AppLocalizationsRu extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsToggle => 'Анонимная статистика';
+
+  @override
+  String get statsToggleHint =>
+      'Как используется приложение, без личных данных. Помогает его улучшать.';
+
+  @override
+  String get rateApp => 'Оценить приложение';
 }

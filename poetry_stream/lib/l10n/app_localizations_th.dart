@@ -97,4 +97,14 @@ class AppLocalizationsTh extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsToggle => 'สถิติแบบไม่ระบุตัวตน';
+
+  @override
+  String get statsToggleHint =>
+      'ดูว่ามีการใช้แอปอย่างไร โดยไม่มีข้อมูลส่วนบุคคล ช่วยให้ปรับปรุงแอปได้';
+
+  @override
+  String get rateApp => 'ให้คะแนนแอป';
 }

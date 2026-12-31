@@ -99,4 +99,14 @@ class AppLocalizationsUr extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsToggle => 'گمنام اعداد و شمار';
+
+  @override
+  String get statsToggleHint =>
+      'ذاتی ڈیٹا کے بغیر ایپ کیسے استعمال ہوتی ہے۔ اسے بہتر بنانے میں مدد دیتا ہے۔';
+
+  @override
+  String get rateApp => 'ایپ کو ریٹ کریں';
 }

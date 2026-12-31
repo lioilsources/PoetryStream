@@ -23,5 +23,8 @@
   "buyWithPrice": "購買 {price}",
   "poemFallbackTitle": "詩歌 {number}",
   "poemCount": "{count, plural, other{{count} 首詩}}",
-  "stanzaCount": "{count, plural, other{{count} 節}}"
+  "stanzaCount": "{count, plural, other{{count} 節}}",
+  "statsToggle": "匿名統計",
+  "statsToggleHint": "了解應用程式的使用情況，不含個人資料。有助於改進應用程式。",
+  "rateApp": "為應用程式評分"
 }

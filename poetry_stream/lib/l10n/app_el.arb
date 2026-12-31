@@ -23,5 +23,8 @@
   "buyWithPrice": "ΑΓΟΡΑ {price}",
   "poemFallbackTitle": "Ποίημα {number}",
   "poemCount": "{count, plural, one{{count} ποίημα} other{{count} ποιήματα}}",
-  "stanzaCount": "{count, plural, one{{count} στροφή} other{{count} στροφές}}"
+  "stanzaCount": "{count, plural, one{{count} στροφή} other{{count} στροφές}}",
+  "statsToggle": "Ανώνυμα στατιστικά",
+  "statsToggleHint": "Πώς χρησιμοποιείται η εφαρμογή, χωρίς προσωπικά δεδομένα. Βοηθά να βελτιωθεί.",
+  "rateApp": "Αξιολόγηση της εφαρμογής"
 }

@@ -97,4 +97,14 @@ class AppLocalizationsTa extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsToggle => 'பெயர் குறிப்பிடாத புள்ளிவிவரங்கள்';
+
+  @override
+  String get statsToggleHint =>
+      'தனிப்பட்ட தரவு இல்லாமல் ஆப் எப்படிப் பயன்படுத்தப்படுகிறது. அதை மேம்படுத்த உதவுகிறது.';
+
+  @override
+  String get rateApp => 'ஆப்பை மதிப்பிடுங்கள்';
 }

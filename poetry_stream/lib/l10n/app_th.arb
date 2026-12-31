@@ -23,5 +23,8 @@
   "buyWithPrice": "ซื้อ {price}",
   "poemFallbackTitle": "บทกวี {number}",
   "poemCount": "{count, plural, other{{count} บท}}",
-  "stanzaCount": "{count, plural, other{{count} บทย่อย}}"
+  "stanzaCount": "{count, plural, other{{count} บทย่อย}}",
+  "statsToggle": "สถิติแบบไม่ระบุตัวตน",
+  "statsToggleHint": "ดูว่ามีการใช้แอปอย่างไร โดยไม่มีข้อมูลส่วนบุคคล ช่วยให้ปรับปรุงแอปได้",
+  "rateApp": "ให้คะแนนแอป"
 }

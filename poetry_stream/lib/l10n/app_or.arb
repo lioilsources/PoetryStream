@@ -23,5 +23,8 @@
   "buyWithPrice": "{price} ରେ କିଣନ୍ତୁ",
   "poemFallbackTitle": "କବିତା {number}",
   "poemCount": "{count, plural, other{{count}ଟି କବିତା}}",
-  "stanzaCount": "{count, plural, other{{count}ଟି ସ୍ତବକ}}"
+  "stanzaCount": "{count, plural, other{{count}ଟି ସ୍ତବକ}}",
+  "statsToggle": "ଅଜ୍ଞାତ ପରିସଂଖ୍ୟାନ",
+  "statsToggleHint": "ବ୍ୟକ୍ତିଗତ ତଥ୍ୟ ବିନା ଆପ୍ କିପରି ବ୍ୟବହୃତ ହୁଏ। ଏହାକୁ ଉନ୍ନତ କରିବାରେ ସାହାଯ୍ୟ କରେ।",
+  "rateApp": "ଆପ୍‌କୁ ରେଟ୍ କରନ୍ତୁ"
 }

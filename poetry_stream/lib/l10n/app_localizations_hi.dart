@@ -97,4 +97,14 @@ class AppLocalizationsHi extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsToggle => 'गुमनाम आँकड़े';
+
+  @override
+  String get statsToggleHint =>
+      'ऐप का उपयोग कैसे होता है, बिना किसी निजी डेटा के। इसे बेहतर बनाने में मदद करता है।';
+
+  @override
+  String get rateApp => 'ऐप को रेट करें';
 }

@@ -26,10 +26,10 @@ Locale resolveLocale(List<Locale>? locales, Iterable<Locale> supported) {
 
 /// Localizations for code that has no BuildContext (engines, providers).
 /// Resolves against the device locales the same way MaterialApp does.
-AppLocalizations get deviceL10n {
-  final locale = resolveLocale(
-    PlatformDispatcher.instance.locales,
-    AppLocalizations.supportedLocales,
-  );
-  return lookupAppLocalizations(locale);
-}
+AppLocalizations get deviceL10n => lookupAppLocalizations(deviceLocale);
+
+/// The supported locale the app shows for the device locales.
+Locale get deviceLocale => resolveLocale(
+      PlatformDispatcher.instance.locales,
+      AppLocalizations.supportedLocales,
+    );

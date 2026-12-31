@@ -23,5 +23,8 @@
   "buyWithPrice": "MUA {price}",
   "poemFallbackTitle": "Bài thơ {number}",
   "poemCount": "{count, plural, other{{count} bài thơ}}",
-  "stanzaCount": "{count, plural, other{{count} khổ thơ}}"
+  "stanzaCount": "{count, plural, other{{count} khổ thơ}}",
+  "statsToggle": "Thống kê ẩn danh",
+  "statsToggleHint": "Cách ứng dụng được sử dụng, không có dữ liệu cá nhân. Giúp cải thiện ứng dụng.",
+  "rateApp": "Đánh giá ứng dụng"
 }

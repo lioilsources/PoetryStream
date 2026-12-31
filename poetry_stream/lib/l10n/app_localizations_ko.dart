@@ -97,4 +97,13 @@ class AppLocalizationsKo extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsToggle => '익명 통계';
+
+  @override
+  String get statsToggleHint => '개인 정보 없이 앱이 어떻게 쓰이는지만 확인해요. 앱 개선에 도움이 돼요.';
+
+  @override
+  String get rateApp => '앱 평가하기';
 }

@@ -23,5 +23,8 @@
   "buyWithPrice": "{price}-ന് വാങ്ങുക",
   "poemFallbackTitle": "കവിത {number}",
   "poemCount": "{count, plural, other{{count} കവിതകൾ}}",
-  "stanzaCount": "{count, plural, other{{count} ഖണ്ഡങ്ങൾ}}"
+  "stanzaCount": "{count, plural, other{{count} ഖണ്ഡങ്ങൾ}}",
+  "statsToggle": "അജ്ഞാത സ്ഥിതിവിവരക്കണക്കുകൾ",
+  "statsToggleHint": "വ്യക്തിഗത വിവരങ്ങളില്ലാതെ ആപ്പ് എങ്ങനെ ഉപയോഗിക്കപ്പെടുന്നു. ഇത് മെച്ചപ്പെടുത്താൻ സഹായിക്കുന്നു.",
+  "rateApp": "ആപ്പിനെ റേറ്റ് ചെയ്യുക"
 }

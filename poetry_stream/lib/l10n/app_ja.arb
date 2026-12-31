@@ -23,5 +23,8 @@
   "buyWithPrice": "{price}で購入",
   "poemFallbackTitle": "詩 {number}",
   "poemCount": "{count, plural, other{{count}篇の詩}}",
-  "stanzaCount": "{count, plural, other{{count}連}}"
+  "stanzaCount": "{count, plural, other{{count}連}}",
+  "statsToggle": "匿名の統計",
+  "statsToggleHint": "個人データなしで、アプリの使われ方を集計します。改善に役立てます。",
+  "rateApp": "アプリを評価する"
 }

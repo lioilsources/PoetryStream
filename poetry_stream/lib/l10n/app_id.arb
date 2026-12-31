@@ -23,5 +23,8 @@
   "buyWithPrice": "BELI {price}",
   "poemFallbackTitle": "Puisi {number}",
   "poemCount": "{count, plural, other{{count} puisi}}",
-  "stanzaCount": "{count, plural, other{{count} bait}}"
+  "stanzaCount": "{count, plural, other{{count} bait}}",
+  "statsToggle": "Statistik anonim",
+  "statsToggleHint": "Cara aplikasi digunakan, tanpa data pribadi. Membantu menyempurnakannya.",
+  "rateApp": "Beri nilai aplikasi"
 }

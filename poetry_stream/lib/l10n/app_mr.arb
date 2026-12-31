@@ -23,5 +23,8 @@
   "buyWithPrice": "{price} मध्ये खरेदी करा",
   "poemFallbackTitle": "कविता {number}",
   "poemCount": "{count, plural, other{{count} कविता}}",
-  "stanzaCount": "{count, plural, other{{count} कडवी}}"
+  "stanzaCount": "{count, plural, other{{count} कडवी}}",
+  "statsToggle": "अनामिक आकडेवारी",
+  "statsToggleHint": "वैयक्तिक डेटाशिवाय अ‍ॅप कसे वापरले जाते. ते सुधारण्यास मदत करते.",
+  "rateApp": "अ‍ॅपला रेट करा"
 }

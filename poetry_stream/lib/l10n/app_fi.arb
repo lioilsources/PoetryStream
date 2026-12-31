@@ -23,5 +23,8 @@
   "buyWithPrice": "OSTA {price}",
   "poemFallbackTitle": "Runo {number}",
   "poemCount": "{count, plural, one{{count} runo} other{{count} runoa}}",
-  "stanzaCount": "{count, plural, one{{count} säe} other{{count} säettä}}"
+  "stanzaCount": "{count, plural, one{{count} säe} other{{count} säettä}}",
+  "statsToggle": "Anonyymit tilastot",
+  "statsToggleHint": "Miten sovellusta käytetään, ilman henkilötietoja. Auttaa parantamaan sitä.",
+  "rateApp": "Arvioi sovellus"
 }

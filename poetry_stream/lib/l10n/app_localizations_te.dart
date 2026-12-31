@@ -98,4 +98,14 @@ class AppLocalizationsTe extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get statsToggle => 'అనామక గణాంకాలు';
+
+  @override
+  String get statsToggleHint =>
+      'వ్యక్తిగత డేటా లేకుండా యాప్‌ను ఎలా ఉపయోగిస్తున్నారు. దీన్ని మెరుగుపరచడానికి సహాయపడుతుంది.';
+
+  @override
+  String get rateApp => 'యాప్‌కు రేటింగ్ ఇవ్వండి';
 }

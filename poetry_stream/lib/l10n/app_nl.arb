@@ -23,5 +23,8 @@
   "buyWithPrice": "{price} KOPEN",
   "poemFallbackTitle": "Gedicht {number}",
   "poemCount": "{count, plural, one{{count} gedicht} other{{count} gedichten}}",
-  "stanzaCount": "{count, plural, one{{count} strofe} other{{count} strofen}}"
+  "stanzaCount": "{count, plural, one{{count} strofe} other{{count} strofen}}",
+  "statsToggle": "Anonieme statistieken",
+  "statsToggleHint": "Hoe de app wordt gebruikt, zonder persoonsgegevens. Helpt om hem te verbeteren.",
+  "rateApp": "Beoordeel de app"
 }
